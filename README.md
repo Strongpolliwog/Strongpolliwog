@@ -2,6 +2,7 @@
 
 학력
 - 영남대학교 입학: 2024년
+- 현재 영남대학교 재학중
 
 <!--
 **Strongpolliwog/Strongpolliwog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
