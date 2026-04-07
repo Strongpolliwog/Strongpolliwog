@@ -1,4 +1,7 @@
-## Hi there 👋
+## 영남대학교 컴퓨터공학전공 김태영입니다.
+
+학력
+- 영남대학교 입학: 2024년
 
 <!--
 **Strongpolliwog/Strongpolliwog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
